@@ -1,0 +1,20 @@
+{
+  "name": "isbnlib",
+  "package": "isbnlib",
+  "version": "1.0.0",
+  "title": "مكتبة isbnlib — مكتبة isbnlib للغة APL للغة APL",
+  "description": "مكتبة isbnlib للغة APL. كلمات عربية للغة APL تلف حزمة isbnlib.",
+  "entry": "isbnlib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "isbnlib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "isbnlib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-isbnlib"
+}
