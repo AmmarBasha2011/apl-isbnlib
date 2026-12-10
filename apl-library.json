@@ -3,7 +3,7 @@
  "package": "isbnlib",
  "version": "1.0.0",
  "title": "مكتبة isbnlib للغة APL",
- "description": "مكتبة isbnlib للغة APL. كلمات عربية للغة APL تلف حزمة isbnlib.",
+ "description": "معالجة أرقام ISBN وبياناتها بأسماء عربية: مفاتيح الواجهات وتحميل الإضافات.",
  "entry": "isbnlib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
